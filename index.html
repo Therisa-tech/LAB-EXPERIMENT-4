@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Campus Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body data-theme="light">
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <h1>KL University</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#clubs">Clubs</a>
+            <a href="#services">Services</a>
+        </nav>
+
+        <button id="themeToggle" aria-pressed="false">
+            Dark Mode
+        </button>
+
+    </header>
+
+    <!-- MAIN SECTION -->
+    <main id="home">
+
+        <section class="welcome">
+            <h2>Smart Campus Dashboard</h2>
+            <p>
+                Welcome to your university dashboard!
+                Explore campus events, clubs, announcements
+                and services in one place.
+            </p>
+        </section>
+
+        <!-- DASHBOARD CARDS -->
+        <section class="dashboard" aria-label="Campus information">
+
+            <!-- CARD 1 -->
+            <article class="card" id="events">
+
+                <span class="card-icon">📅</span>
+
+                <h3>Campus Events</h3>
+
+                <p>
+                    Explore upcoming university events,
+                    workshops, seminars and celebrations.
+                </p>
+
+                <span class="card-tag">Upcoming</span>
+
+            </article>
+
+            <!-- CARD 2 -->
+            <article class="card" id="clubs">
+
+                <span class="card-icon">👥</span>
+
+                <h3>Student Clubs</h3>
+
+                <p>
+                    Join technical clubs, cultural clubs
+                    and student communities.
+                </p>
+
+                <span class="card-tag">Join Now</span>
+
+            </article>
+
+            <!-- CARD 3 -->
+            <article class="card important">
+
+                <span class="card-icon">📢</span>
+
+                <h3>Announcements</h3>
+
+                <p>
+                    Check important university notifications,
+                    examination updates and notices.
+                </p>
+
+                <span class="card-tag important-tag">
+                    Important
+                </span>
+
+            </article>
+
+            <!-- CARD 4 -->
+            <article class="card" id="services">
+
+                <span class="card-icon">🏫</span>
+
+                <h3>Campus Services</h3>
+
+                <p>
+                    Access library information, transport,
+                    student support and other services.
+                </p>
+
+                <span class="card-tag">Available</span>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 KL University | Smart Campus Dashboard</p>
+    </footer>
+
+</body>
+</html>
