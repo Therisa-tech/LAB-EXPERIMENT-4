@@ -1,2 +1,11 @@
-# LAB-EXPERIMENT-4
-Modern CSS - Theming, Motion and Dark Mode
+## Project Update
+
+Smart Campus Dashboard developed using modern CSS.
+
+Features:
+- Light and Dark Mode
+- CSS Variables
+- Hover Effects
+- CSS Animations
+- Responsive Design
+- Container Queries
